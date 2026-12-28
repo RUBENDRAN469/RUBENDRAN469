@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="860" height="330" role="img" aria-label="Technology Stack — Animated Logo Tiles">
+  <defs>
+    <linearGradient id="stackBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="60%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="stackAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes tileWave {
+      0%, 72%, 100% {
+        transform: translateY(0px) scale(1);
+        filter: brightness(1);
+      }
+      12% {
+        transform: translateY(-6px) scale(1.04);
+        filter: brightness(1.22);
+      }
+      24% {
+        transform: translateY(0px) scale(1);
+        filter: brightness(1);
+      }
+    }
+    @keyframes cornerBlink {
+      0%, 75%, 100% { opacity: 0.35; }
+      12% { opacity: 1; }
+    }
+    .tile {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: tileWave 4.8s ease-in-out infinite;
+    }
+    .t1  { animation-delay: 0.00s; }
+    .t2  { animation-delay: 0.30s; }
+    .t3  { animation-delay: 0.60s; }
+    .t4  { animation-delay: 0.90s; }
+    .t5  { animation-delay: 1.20s; }
+    .t6  { animation-delay: 1.50s; }
+    .t7  { animation-delay: 1.80s; }
+    .t8  { animation-delay: 2.10s; }
+    .t9  { animation-delay: 2.40s; }
+    .t10 { animation-delay: 2.70s; }
+    .t11 { animation-delay: 3.00s; }
+    .t12 { animation-delay: 3.30s; }
+
+    .title-font { font-family: 'Courier New', Consolas, monospace; font-weight: 700; }
+    .tile-label { font-family: 'Courier New', Consolas, monospace; font-size: 12px; font-weight: 700; text-anchor: middle; fill: #e6edf3; }
+    .logo-text { font-family: 'Courier New', Consolas, monospace; font-weight: 700; text-anchor: middle; }
+  </style>
+
+  <!-- Card Container -->
+  <rect width="860" height="330" rx="18" fill="url(#stackBg)"/>
+  <rect x="2" y="2" width="856" height="326" rx="16" fill="none" stroke="#30363d" stroke-width="2"/>
+  <rect x="24" y="16" width="812" height="3" fill="url(#stackAccent)" opacity="0.8"/>
+
+  <!-- Section Header -->
+  <g transform="translate(28, 46)">
+    <rect x="0" y="-12" width="10" height="10" fill="#818cf8"/>
+    <text x="18" y="-2" class="title-font" font-size="16" fill="#f8fafc" letter-spacing="1.5">TECH STACK // CORE TOOLKIT</text>
+    <text x="646" y="-2" class="title-font" font-size="12" fill="#8b949e">12 TECHNOLOGIES</text>
+  </g>
+
+  <!-- Row 1: 6 square tiles (112x108 each, gap 24 -> total 6*112 + 5*24 = 792, start x = 34) -->
+  <!-- Tile 1: TypeScript -->
+  <g class="tile t1" transform="translate(34, 72)">
+    <rect width="112" height="108" rx="12" fill="#161b22" stroke="#3178c6" stroke-width="1.8"/>
+    <rect x="8" y="8" width="5" height="5" fill="#3178c6"/>
+    <rect x="34" y="20" width="44" height="44" rx="8" fill="#3178c6"/>
+    <text x="58" y="54" class="logo-text" font-size="22" fill="#ffffff">TS</text>
+    <text x="56" y="88" class="tile-label">TypeScript</text>
+  </g>
+
+  <!-- Tile 2: React -->
+  <g class="tile t2" transform="translate(170, 72)">
+    <rect width="112" height="108" rx="12" fill="#161b22" stroke="#38bdf8" stroke-width="1.8"/>
+    <rect x="8" y="8" width="5" height="5" fill="#38bdf8"/>
+    <g transform="translate(56, 42)">
+      <ellipse rx="21" ry="8" fill="none" stroke="#38bdf8" stroke-width="2.2"/>
+      <ellipse rx="21" ry="8" transform="rotate(60)" fill="none" stroke="#38bdf8" stroke-width="2.2"/>
+      <ellipse rx="21" ry="8" transform="rotate(120)" fill="none" stroke="#38bdf8" stroke-width="2.2"/>
+      <circle r="4" fill="#38bdf8"/>
+    </g>
+    <text x="56" y="88" class="tile-label">React</text>
+  </g>
+
+  <!-- Tile 3: Next.js -->
+  <g class="tile t3" transform="translate(306, 72)">
+    <rect width="112" height="108" rx="12" fill="#161b22" stroke="#e2e8f0" stroke-width="1.8"/>
+    <rect x="8" y="8" width="5" height="5" fill="#e2e8f0"/>
+    <circle cx="56" cy="42" r="22" fill="#000000" stroke="#e2e8f0" stroke-width="2"/>
+    <path d="M 47 52 L 47 32 L 66 53 M 65 32 L 65 44" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="square"/>
+    <text x="56" y="88" class="tile-label">Next.js</text>
+  </g>
+
+  <!-- Tile 4: Node.js -->
+  <g class="tile t4" transform="translate(442, 72)">
+    <rect width="112" height="108" rx="12" fill="#161b22" stroke="#22c55e" stroke-width="1.8"/>
+    <rect x="8" y="8" width="5" height="5" fill="#22c55e"/>
+    <polygon points="56,19 76,30.5 76,53.5 56,65 36,53.5 36,30.5" fill="#14532d" stroke="#22c55e" stroke-width="2.2"/>
+    <text x="56" y="48" class="logo-text" font-size="16" fill="#4ade80">JS</text>
+    <text x="56" y="88" class="tile-label">Node.js</text>
+  </g>
+
+  <!-- Tile 5: Python -->
+  <g class="tile t5" transform="translate(578, 72)">
+    <rect width="112" height="108" rx="12" fill="#161b22" stroke="#eab308" stroke-width="1.8"/>
+    <rect x="8" y="8" width="5" height="5" fill="#eab308"/>
+    <path d="M 44 26 H 62 C 66 26 68 29 68 33 V 41 H 46 C 42 41 38 43 38 48 V 52 H 34 C 31 52 30 49 30 45 V 37 C 30 31 35 26 44 26 Z" fill="#3b82f6"/>
+    <path d="M 68 58 H 50 C 46 58 44 55 44 51 V 43 H 66 C 70 43 74 41 74 36 V 32 H 78 C 81 32 82 35 82 39 V 47 C 82 53 77 58 68 58 Z" fill="#eab308"/>
+    <circle cx="48" cy="32" r="2" fill="#ffffff"/>
+    <circle cx="64" cy="52" r="2" fill="#ffffff"/>
+    <text x="56" y="88" class="tile-label">Python</text>
+  </g>
+
+  <!-- Tile 6: Go -->
+  <g class="tile t6" transform="translate(714, 72)">
+    <rect width="112" height="108" rx="12" fill="#161b22" stroke="#06b6d4" stroke-width="1.8"/>
+    <rect x="8" y="8" width="5" height="5" fill="#06b6d4"/>
+    <rect x="31" y="24" width="50" height="36" rx="10" fill="#083344" stroke="#06b6d4" stroke-width="2"/>
+    <text x="56" y="49" class="logo-text" font-size="22" fill="#22d3ee">GO</text>
+    <text x="56" y="88" class="tile-label">Golang</text>
+  </g>
+
+  <!-- Row 2: 6 square tiles -->
+  <!-- Tile 7: Docker -->
+  <g class="tile t7" transform="translate(34, 198)">
+    <rect width="112" height="108" rx="12" fill="#161b22" stroke="#0ea5e9" stroke-width="1.8"/>
+    <rect x="8" y="8" width="5" height="5" fill="#0ea5e9"/>
+    <g fill="#0ea5e9">
+      <rect x="44" y="24" width="8" height="8" rx="1"/>
+      <rect x="54" y="24" width="8" height="8" rx="1"/>
+      <rect x="34" y="34" width="8" height="8" rx="1"/>
+      <rect x="44" y="34" width="8" height="8" rx="1"/>
+      <rect x="54" y="34" width="8" height="8" rx="1"/>
+      <rect x="64" y="34" width="8" height="8" rx="1"/>
+      <path d="M 30 45 H 80 C 78 57 68 62 53 62 C 39 62 31 55 30 45 Z"/>
+    </g>
+    <text x="56" y="88" class="tile-label">Docker</text>
+  </g>
+
+  <!-- Tile 8: PostgreSQL -->
+  <g class="tile t8" transform="translate(170, 198)">
+    <rect width="112" height="108" rx="12" fill="#161b22" stroke="#60a5fa" stroke-width="1.8"/>
+    <rect x="8" y="8" width="5" height="5" fill="#60a5fa"/>
+    <ellipse cx="56" cy="28" rx="18" ry="7" fill="#1e3a8a" stroke="#60a5fa" stroke-width="2"/>
+    <path d="M 38 28 V 52 C 38 56 46 59 56 59 C 66 59 74 56 74 52 V 28" fill="#1e3a8a" stroke="#60a5fa" stroke-width="2"/>
+    <path d="M 38 40 C 38 44 46 47 56 47 C 66 47 74 44 74 40" fill="none" stroke="#60a5fa" stroke-width="2"/>
+    <text x="56" y="88" class="tile-label">PostgreSQL</text>
+  </g>
+
+  <!-- Tile 9: Redis -->
+  <g class="tile t9" transform="translate(306, 198)">
+    <rect width="112" height="108" rx="12" fill="#161b22" stroke="#f43f5e" stroke-width="1.8"/>
+    <rect x="8" y="8" width="5" height="5" fill="#f43f5e"/>
+    <polygon points="56,22 78,32 56,42 34,32" fill="#f43f5e"/>
+    <polygon points="56,34 78,44 56,54 34,44" fill="#be123c" opacity="0.9"/>
+    <polygon points="56,46 78,56 56,64 34,56" fill="#881337" opacity="0.9"/>
+    <text x="56" y="88" class="tile-label">Redis</text>
+  </g>
+
+  <!-- Tile 10: Tailwind CSS -->
+  <g class="tile t10" transform="translate(442, 198)">
+    <rect width="112" height="108" rx="12" fill="#161b22" stroke="#2dd4bf" stroke-width="1.8"/>
+    <rect x="8" y="8" width="5" height="5" fill="#2dd4bf"/>
+    <path d="M 40 36 C 44 26 52 24 60 28 C 66 31 68 37 74 36 C 70 46 62 48 54 44 C 48 41 46 35 40 36 Z" fill="#2dd4bf"/>
+    <path d="M 32 50 C 36 40 44 38 52 42 C 58 45 60 51 66 50 C 62 60 54 62 46 58 C 40 55 38 49 32 50 Z" fill="#2dd4bf"/>
+    <text x="56" y="88" class="tile-label">Tailwind</text>
+  </g>
+
+  <!-- Tile 11: GraphQL -->
+  <g class="tile t11" transform="translate(578, 198)">
+    <rect width="112" height="108" rx="12" fill="#161b22" stroke="#ec4899" stroke-width="1.8"/>
+    <rect x="8" y="8" width="5" height="5" fill="#ec4899"/>
+    <polygon points="56,21 75,32 75,54 56,65 37,54 37,32" fill="none" stroke="#ec4899" stroke-width="2"/>
+    <polygon points="56,21 75,54 37,54" fill="none" stroke="#ec4899" stroke-width="2"/>
+    <circle cx="56" cy="21" r="3.5" fill="#ec4899"/>
+    <circle cx="75" cy="32" r="3.5" fill="#ec4899"/>
+    <circle cx="75" cy="54" r="3.5" fill="#ec4899"/>
+    <circle cx="56" cy="65" r="3.5" fill="#ec4899"/>
+    <circle cx="37" cy="54" r="3.5" fill="#ec4899"/>
+    <circle cx="37" cy="32" r="3.5" fill="#ec4899"/>
+    <text x="56" y="88" class="tile-label">GraphQL</text>
+  </g>
+
+  <!-- Tile 12: Git -->
+  <g class="tile t12" transform="translate(714, 198)">
+    <rect width="112" height="108" rx="12" fill="#161b22" stroke="#f97316" stroke-width="1.8"/>
+    <rect x="8" y="8" width="5" height="5" fill="#f97316"/>
+    <rect x="40" y="26" width="32" height="32" rx="6" transform="rotate(45 56 42)" fill="#f97316"/>
+    <circle cx="50" cy="38" r="3.2" fill="#0d1117"/>
+    <circle cx="62" cy="44" r="3.2" fill="#0d1117"/>
+    <circle cx="50" cy="50" r="3.2" fill="#0d1117"/>
+    <path d="M 50 38 V 50 M 50 38 L 62 44" stroke="#0d1117" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="56" y="88" class="tile-label">Git</text>
+  </g>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 174" width="860" height="174" role="img" aria-label="Project 04: EduPilotsAI (light theme)">
+  <title>Project 04: EduPilotsAI (light theme)</title>
+  <desc>AI-powered educational application. Live URL: https://edupilotsai.vercel.app/</desc>
+  <defs>
+    <linearGradient id="pbg-04-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff5f7"/>
+      <stop offset="55%" stop-color="#ffeef2"/>
+      <stop offset="100%" stop-color="#fff8f9"/>
+    </linearGradient>
+    <linearGradient id="pglow-04-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#be123c"/>
+      <stop offset="50%" stop-color="#9f1239"/>
+      <stop offset="100%" stop-color="#e11d48"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes pixelReveal {
+      0%, 10% { opacity: 0.2; transform: scale(0.7); }
+      28%, 74% { opacity: 0.95; transform: scale(1); }
+      92%, 100% { opacity: 0.2; transform: scale(0.7); }
+    }
+    @keyframes badgePulse {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 1; }
+    }
+    .b-sq {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pixelReveal 4.8s ease-in-out infinite;
+    }
+    .badge { animation: badgePulse 3.2s ease-in-out infinite; }
+    .mono { font-family: 'Courier New', Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    @media (prefers-reduced-motion: reduce) {
+      .b-sq, .badge { animation: none; opacity: 1; transform: none; }
+    }
+  </style>
+
+  <!-- Card Background -->
+  <rect width="860" height="174" rx="16" fill="url(#pbg-04-light)"/>
+  <rect x="2" y="2" width="856" height="170" rx="14" fill="none" stroke="#fecdd3" stroke-width="2"/>
+
+  <!-- Animated Pixel-Square Border -->
+  <rect class="b-sq" x="24" y="12" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 0.00s"/><rect class="b-sq" x="24" y="156" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 0.35s"/><rect class="b-sq" x="42" y="12" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 0.06s"/><rect class="b-sq" x="42" y="156" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 0.41s"/><rect class="b-sq" x="60" y="12" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 0.12s"/><rect class="b-sq" x="60" y="156" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 0.47s"/><rect class="b-sq" x="78" y="12" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 0.18s"/><rect class="b-sq" x="78" y="156" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 0.53s"/><rect class="b-sq" x="96" y="12" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 0.24s"/><rect class="b-sq" x="96" y="156" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 0.59s"/><rect class="b-sq" x="114" y="12" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 0.30s"/><rect class="b-sq" x="114" y="156" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 0.65s"/><rect class="b-sq" x="132" y="12" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 0.36s"/><rect class="b-sq" x="132" y="156" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 0.71s"/><rect class="b-sq" x="150" y="12" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 0.42s"/><rect class="b-sq" x="150" y="156" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 0.77s"/><rect class="b-sq" x="168" y="12" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 0.48s"/><rect class="b-sq" x="168" y="156" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 0.83s"/><rect class="b-sq" x="186" y="12" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 0.54s"/><rect class="b-sq" x="186" y="156" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 0.89s"/><rect class="b-sq" x="204" y="12" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 0.60s"/><rect class="b-sq" x="204" y="156" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 0.95s"/><rect class="b-sq" x="222" y="12" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 0.66s"/><rect class="b-sq" x="222" y="156" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 1.01s"/><rect class="b-sq" x="240" y="12" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 0.72s"/><rect class="b-sq" x="240" y="156" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 1.07s"/><rect class="b-sq" x="258" y="12" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 0.78s"/><rect class="b-sq" x="258" y="156" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 1.13s"/><rect class="b-sq" x="276" y="12" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 0.84s"/><rect class="b-sq" x="276" y="156" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 1.19s"/><rect class="b-sq" x="294" y="12" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 0.90s"/><rect class="b-sq" x="294" y="156" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 1.25s"/><rect class="b-sq" x="312" y="12" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 0.96s"/><rect class="b-sq" x="312" y="156" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 1.31s"/><rect class="b-sq" x="330" y="12" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 1.02s"/><rect class="b-sq" x="330" y="156" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 1.37s"/><rect class="b-sq" x="348" y="12" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 1.08s"/><rect class="b-sq" x="348" y="156" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 1.43s"/><rect class="b-sq" x="366" y="12" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 1.14s"/><rect class="b-sq" x="366" y="156" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 1.49s"/><rect class="b-sq" x="384" y="12" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 1.20s"/><rect class="b-sq" x="384" y="156" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 1.55s"/><rect class="b-sq" x="402" y="12" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 1.26s"/><rect class="b-sq" x="402" y="156" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 1.61s"/><rect class="b-sq" x="420" y="12" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 1.32s"/><rect class="b-sq" x="420" y="156" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 1.67s"/><rect class="b-sq" x="438" y="12" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 1.38s"/><rect class="b-sq" x="438" y="156" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 1.73s"/><rect class="b-sq" x="456" y="12" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 1.44s"/><rect class="b-sq" x="456" y="156" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 1.79s"/><rect class="b-sq" x="474" y="12" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 1.50s"/><rect class="b-sq" x="474" y="156" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 1.85s"/><rect class="b-sq" x="492" y="12" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 1.56s"/><rect class="b-sq" x="492" y="156" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 1.91s"/><rect class="b-sq" x="510" y="12" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 1.62s"/><rect class="b-sq" x="510" y="156" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 1.97s"/><rect class="b-sq" x="528" y="12" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 1.68s"/><rect class="b-sq" x="528" y="156" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 2.03s"/><rect class="b-sq" x="546" y="12" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 1.74s"/><rect class="b-sq" x="546" y="156" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 2.09s"/><rect class="b-sq" x="564" y="12" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 1.80s"/><rect class="b-sq" x="564" y="156" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 2.15s"/><rect class="b-sq" x="582" y="12" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 1.86s"/><rect class="b-sq" x="582" y="156" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 2.21s"/><rect class="b-sq" x="600" y="12" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 1.92s"/><rect class="b-sq" x="600" y="156" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 2.27s"/><rect class="b-sq" x="618" y="12" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 1.98s"/><rect class="b-sq" x="618" y="156" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 2.33s"/><rect class="b-sq" x="636" y="12" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 2.04s"/><rect class="b-sq" x="636" y="156" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 2.39s"/><rect class="b-sq" x="654" y="12" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 2.10s"/><rect class="b-sq" x="654" y="156" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 2.45s"/><rect class="b-sq" x="672" y="12" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 2.16s"/><rect class="b-sq" x="672" y="156" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 2.51s"/><rect class="b-sq" x="690" y="12" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 2.22s"/><rect class="b-sq" x="690" y="156" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 2.57s"/><rect class="b-sq" x="708" y="12" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 2.28s"/><rect class="b-sq" x="708" y="156" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 2.63s"/><rect class="b-sq" x="726" y="12" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 2.34s"/><rect class="b-sq" x="726" y="156" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 2.69s"/><rect class="b-sq" x="744" y="12" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 0.00s"/><rect class="b-sq" x="744" y="156" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 0.35s"/><rect class="b-sq" x="762" y="12" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 0.06s"/><rect class="b-sq" x="762" y="156" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 0.41s"/><rect class="b-sq" x="780" y="12" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 0.12s"/><rect class="b-sq" x="780" y="156" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 0.47s"/><rect class="b-sq" x="798" y="12" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 0.18s"/><rect class="b-sq" x="798" y="156" width="6" height="6" rx="1" fill="#e11d48" style="animation-delay: 0.53s"/><rect class="b-sq" x="816" y="12" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 0.24s"/><rect class="b-sq" x="816" y="156" width="6" height="6" rx="1" fill="#9f1239" style="animation-delay: 0.59s"/><rect class="b-sq" x="834" y="12" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 0.30s"/><rect class="b-sq" x="834" y="156" width="6" height="6" rx="1" fill="#be123c" style="animation-delay: 0.65s"/>
+
+  <!-- Inner Subtle Glow Panel -->
+  <rect x="22" y="28" width="816" height="118" rx="12" fill="#ffffff" stroke="#fda4af" stroke-width="1.4"/>
+
+  <!-- Project Number Pixel Badge -->
+  <g class="badge" transform="translate(38, 46)">
+    <rect x="0" y="0" width="66" height="66" rx="10" fill="#fff1f2" stroke="url(#pglow-04-light)" stroke-width="2"/>
+    <rect x="6" y="6" width="5" height="5" fill="#be123c"/>
+    <rect x="55" y="6" width="5" height="5" fill="#9f1239"/>
+    <rect x="6" y="55" width="5" height="5" fill="#9f1239"/>
+    <rect x="55" y="55" width="5" height="5" fill="#e11d48"/>
+    <text x="33" y="42" class="mono" font-size="24" font-weight="700" text-anchor="middle" fill="#4c0519">04</text>
+  </g>
+
+  <!-- Project Title -->
+  <text x="122" y="62" class="mono" font-size="20" font-weight="700" fill="#4c0519" letter-spacing="0.8">EduPilotsAI</text>
+
+  <!-- Live URL Pill -->
+  <g transform="translate(592, 42)">
+    <rect x="0" y="0" width="230" height="24" rx="5" fill="#fff1f2" stroke="#be123c" stroke-width="1"/>
+    <text x="115" y="16" class="mono" font-size="10.5" font-weight="700" text-anchor="middle" fill="#9f1239">edupilotsai.vercel.app</text>
+  </g>
+
+  <!-- Description -->
+  <text x="122" y="88" class="sans" font-size="13.5" fill="#881337">AI-powered educational application.</text>
+
+  <!-- Tag Pills -->
+  <rect x="122" y="126" width="64" height="22" rx="4" fill="#fff1f2" stroke="#be123c" stroke-width="1"/><text x="154.0" y="141" class="mono" font-size="10.5" font-weight="700" text-anchor="middle" fill="#9f1239">AI</text><rect x="196" y="126" width="96" height="22" rx="4" fill="#fff1f2" stroke="#fda4af" stroke-width="1"/><text x="244.0" y="141" class="mono" font-size="10.5" font-weight="700" text-anchor="middle" fill="#9f1239">EDUCATION</text><rect x="302" y="126" width="80" height="22" rx="4" fill="#fff1f2" stroke="#fda4af" stroke-width="1"/><text x="342.0" y="141" class="mono" font-size="10.5" font-weight="700" text-anchor="middle" fill="#9f1239">WEB APP</text>
+
+  <!-- Bottom Right Arrow Indicator -->
+  <text x="820" y="141" class="mono" font-size="12" font-weight="700" text-anchor="end" fill="#9f5869">LIVE DEMO -&gt;</text>
+</svg>
